@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fit fuel</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        html {
+    scroll-behavior: smooth;
+}
+        body{
+            background-color: #FFFFFF;
+        }
+        .container{
+            background: url(./image/gymbag.png);
+            height: 800px;
+        }
+        .header{
+            /* border: 2px solid black; */
+            width: 100%;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            position: fixed;
+            background-color: black;
+            opacity: 0.7;
+            z-index:1000;
+
+        }
+        .logo{
+            font-size: 20px;
+            color: white;
+            display: flex;
+            align-items: center;
+           justify-content: center;
+            /* border: 2px solid black; */
+            width: 200px;
+            height: 50px;
+            margin-left: 40PX;
+
+        }
+        .logo img{
+            width: 100%;
+            height: 100%;
+        }
+        ul{
+            display: flex;
+            list-style: none;
+            margin-left: 350px;
+        }
+        ul li{
+            position: relative;
+        }
+        ul li a{
+            text-decoration: none;
+            color: white;
+            padding: 10px;
+            font-size: 20px;
+            transition-duration: 0.3s;
+        }
+        ul li a:hover {
+        color: #7CFF00;
+         text-decoration: underline;
+        text-underline-offset: 6px;
+}
+        .btn{
+            margin-left: 100PX;
+            
+        }
+        .btn button{
+            cursor: pointer;
+            width: 120px;
+            height: 30px;
+            font-size: 15px;
+            font-weight: bold;
+            background-color: #7CFF00;
+            color: black;
+            border-radius:20px ;
+            transition-duration: 0.1;
+            border: #7CFF00;
+        }
+        .btn button:hover{
+            background-color: black;
+            color: #65d900;
+            border: 3px solid white;
+            
+        }
+        .intro{
+            position: absolute;
+            /* border: 2px solid; */
+            width: 400px;
+            height: 500px;
+            text-align: left;
+            top: 200px;
+            left: 100px;
+        }
+        .intro h1{
+         color:white;
+         font-size: 40px;
+        }
+        .intro h2{
+            color:#7CFF00;
+            font-size: 50px;
+        }
+        .intro p{
+            text-align: left;
+            font-size: 20px;
+            color: white;
+        }
+        .intro button{
+            cursor: pointer;
+            width: 170px;
+            height: 40px;
+            background-color: #7CFF00;
+            font-size: 20px;
+            border-radius: 10px;
+            border: #7CFF00;
+            
+        }
+        .cart{
+            height: 400px;
+            /* border: 2px solid black; */
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-around;
+            
+        }
+        .cart1{
+
+            /* margin-top: 10px; */
+            padding: 1px 10px;
+            Width: 300px;
+            Height: 350px;
+            /* border: 2px solid black; */
+            border-radius: 20px;
+            background-color: #ffffff;
+            box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        }
+        .cart h1{
+            text-align: center;
+            font-weight: bold;
+        }
+         .cart2{
+             padding: 1px 10px;
+            border-radius: 20px;
+            /* margin-top: 100px; */
+            Width: 300px;
+            Height: 350px;
+            /* border: 2px solid black; */
+            background-color: #ffffff;
+            box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        }
+         .cart3{
+             padding: 1px 10px;
+            border-radius: 20px;
+            /* margin-top: 100px; */
+            Width: 300px;
+            Height: 350px;
+            /* border: 2px solid black; */
+            background-color: #ffffff;
+            box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        }
+        
+         .img{
+            /* border: 2px solid; */
+              Width: 240px;
+            Height: 160px;
+            border-radius: 20px;
+            margin-top: 5px;
+            margin-left: 8px;
+            padding-left: 30px;
+         }
+         .img img{
+            width: 100%;
+            height: 100%;
+         }
+         .feature{
+            height: 80px;
+            /* border: 2px; */
+            border-bottom: 3px solid #7CFF00;
+            font-size: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 60px;
+            font-weight: bold;
+            width: 100%;
+            /* margin-left: 42%; */
+            
+         }
+         .feature:hover{
+            color: #7CFF00;
+         }
+         .customer{
+            border: 5px solid #7CFF00;
+            height: 400px;
+            background-color: black;
+            border-radius: 20px;
+            
+         }
+         .customer h1{
+            color: white;
+            text-align: center;
+            font-size: 40PX;
+         }
+         .customer h2{
+            color:#7CFF00;
+            text-align: center;
+            font-size: 40px;
+         }
+         .customer1{
+            width: 350px;
+            height: 200px;
+            /* border:3px solid #7CFF00; */
+            background-color: #5A5A5A;
+            float: left;
+            margin-left: 200px;
+             margin-top: 20px;
+             border-radius: 10px;
+         }
+         .customer1 P{
+            color: white;
+            padding-top: 10px;
+            padding-left: 10px;
+            padding-right: 10px;
+         }
+         .memimg{
+            /* border: 2px solid white; */
+            width: 80px;
+            height: 40px;
+            margin-top: 10px;
+         }
+         .memimg img{
+            width: 100%;
+         }
+         #tdesign{
+            padding-left: 80px;
+            color: #7CFF00;
+         }
+         #tdesign2{
+            padding-left: 80px;
+            color: white;
+         }
+         .customer2{
+            width: 350px;
+            height: 200px;
+            /* border:3px solid #7CFF00; */
+          background-color: #5A5A5A;
+          float: left;
+          margin-left: 100px;
+          margin-top: 20px;
+          border-radius: 10px;
+         }
+         
+         .customer2 P{
+            color: white;
+            padding-top: 10px;
+            padding-left: 10px;
+            padding-right: 10px;
+         }
+         h6{
+            color: white;
+            font-size: 20px;
+         }
+         .cart12 button{
+            width: 170px;
+            height: 40px;
+            background-color: #7CFF00;
+            font-size: 20px;
+            border-radius: 10px;
+            border: #7CFF00;
+             margin-top: 40px;
+            margin-left: 70px;
+            
+         }
+         .cart22 button{
+            width: 170px;
+            height: 40px;
+            background-color: #7CFF00;
+            font-size: 20px;
+            border-radius: 10px;
+            border: #7CFF00;
+            margin-top: 40px;
+            margin-left: 70px;
+            
+         }
+         .cart33 button{
+            width: 200px;
+            height: 40px;
+            background-color: #7CFF00;
+            font-size: 20px;
+            border-radius: 10px;
+            border: #7CFF00;
+             margin-top: 40px;
+            margin-left: 70px;
+            
+         }
+         .footer{
+            display: flex;
+            justify-content: space-around;
+            border: 2px solid black;
+            height: 250px;
+            background-color: black;
+         }
+         .name{
+            width: 300px;
+            border: 2px solid;
+            margin-left: 20px;
+            margin-top: 5px;
+         }
+         .name h2{
+            padding-top: 20px;
+            text-align: center;
+            color: white;
+         }
+         .name p{
+            font-size: 20px;
+            color: white;
+         }
+         
+    
+        .cart11{
+            height: 400px;
+            /* border: 2px solid black; */
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-around;
+            
+        }
+        .cart12{
+
+            /* margin-top: 10px; */
+            Width: 330px;
+            Height: 350px;
+            /* border: 2px solid black; */
+            border-radius: 20px;
+            background-color: #ffffff;
+            box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        }
+        .cart12 h1{
+          padding-left: 60px;
+            font-weight: bold;
+            padding-top: 15px;
+        }
+        .cart12 h2{
+            padding-left: 30px;
+        }
+         .cart22{
+            border-radius: 20px;
+            /* margin-top: 100px; */
+            Width: 330px;
+            Height: 350px;
+            /* border: 2px solid black; */
+            background-color: #ffffff;
+            box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        }
+        .cart22 h1{
+            padding-top: 15px;
+         padding-left: 80px;
+            font-weight: bold;
+        }
+        .cart22 h2{
+            padding-left: 30px;
+        }
+         .cart33{
+            border-radius: 20px;
+            /* margin-top: 100px; */
+            Width: 330px;
+            Height: 350px;
+            /* border: 2px solid black; */
+            background-color: #ffffff;
+            box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        }
+        .cart33 h1{
+            padding-top: 15px;
+            padding-left: 30px;
+            font-weight: bold;
+        }
+        .cart33 h2{
+            padding-left: 30px;
+        }
+        .fitness-form {
+            top: 200px;
+            left: 910px;
+            position: absolute;
+    width: 330px;
+    padding: 25px;
+    background: #7CFF00;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+}
+
+.fitness-form h2 {
+    margin: 0 0 20px;
+    text-align: center;
+    color: white;
+    font-size: 28px;
+    line-height: 1.1;
+    font-family: Arial, sans-serif;
+}
+
+.fitness-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.fitness-form input,
+.fitness-form select,
+.fitness-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+    background: white;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 13px;
+    color: #333;
+}
+
+.fitness-form textarea {
+    height: 75px;
+    resize: none;
+}
+
+.fitness-form button {
+    border: none;
+    padding: 13px;
+    border-radius: 6px;
+    background: white;
+    color: #65d900;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 280px;
+    
+}
+
+.fitness-form button:hover {
+    background: #111;
+    color: #7CFF00;
+}           
+.mega-menu{
+    position:absolute;
+    top:45px;
+    left:-250px;
+    width:600px;
+    background:#1b1b1b;
+    padding:25px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    border-top:3px solid #65d900;
+    opacity:0;
+    visibility:hidden;
+    transition:.3s;
+    box-shadow:0 10px 25px rgba(0,0,0,.5);
+}
+.dropdown:hover .mega-menu{
+    opacity:1;
+    visibility:visible;
+}
+.mega-menu h3{
+    color:#7CFF00;
+    margin-bottom:12px;
+    font-size:17px;
+}
+.mega-menu a{
+    display:block;
+    color:#ddd;
+    margin:10px 0;
+    font-size:14px;
+}
+.mega-menu a:hover{
+    color:#7CFF00;
+}
+.link{
+    display: flex;
+    flex-direction: column;
+   width: 150px;
+   height: 200px;
+   /* border: 2px solid white; */
+}
+.link h2{
+    padding-top: 20px;
+    color: #7CFF00;
+     
+}
+.link p{
+    color: white;
+     padding-top: 30px;
+}
+
+    </style>
+</head>
+<body>
+    <section id="Home">
+    <div class="container">
+    <div class="header">
+        <div class="logo">
+            <img src="./image/LOGO.png" alt="">
+        </div>
+        <ul>
+            <li>
+                <a href="#Home">Home</a>
+
+            </li>
+            <li class="dropdown">
+                <a href="#feature">Feature</a>
+                     <div class="mega-menu">
+
+                <div>
+                    <h3>Workout</h3>
+                    <a href="#">Personal Training</a>
+                    <a href="#">Workout Plans</a>
+                    <a href="#">Cardio Training</a>
+                </div>
+
+                <div>
+                    <h3>Gym</h3>
+                    <a href="#">Modern Equipment</a>
+                    <a href="#">Trainers</a>
+                    <a href="#">Gym Classes</a>
+                </div>
+
+                <div>
+                    <h3>Members</h3>
+                    <a href="#">Member Area</a>
+                    <a href="#">Progress Tracking</a>
+                    <a href="#">Fitness Goals</a>
+                </div>
+
+            </div>
+            </li>
+                
+            
+            <li class="dropdown">
+                <a href="#Pricing">Pricing</a>
+
+
+
+            <div class="mega-menu">
+
+                <div>
+                    <h3>Membership</h3>
+                    <a href="#">Basic Plan</a>
+                    <a href="#">Standard Plan</a>
+                    <a href="#">Premium Plan</a>
+                </div>
+
+                <div>
+                    <h3>Plans</h3>
+                    <a href="#">Monthly</a>
+                    <a href="#">3 Months</a>
+                    <a href="#">Yearly</a>
+                </div>
+
+                <div>
+                    <h3>Benefits</h3>
+                    <a href="#">Free Trial</a>
+                    <a href="#">Personal Trainer</a>
+                    <a href="#">Diet Plan</a>
+                </div>
+
+            </div>
+
+
+            </li>
+            <li><a href="#Customer">Member</a></li>
+            <li><a href="#Home">Contact us</a></li>
+        </ul>
+        <div class="btn">
+            <button>Join Now</button>
+        </div>
+    </div>
+    
+    <div class="intro">
+        <h2>Get Stronger.</h2>
+        <h1 >Get Fitter.</h1>
+        <h1 >Live Better.</h1>
+        <br>
+        <p>Transform your body and build a healthier lifestyle with personalized workouts, expert trainers, and simple fitness plans designed for you.</p>
+        <br>
+        <br>
+        <button>Get Started<i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+    </section>
+
+    </div>
+    <section id="feature">    
+        <div class="feature">Feature</div>
+        
+        </section>
+        
+        <div class="fitness-form">
+    <h2>Get Fit in<br>90 Days</h2>
+            
+    <form>
+        <input type="text" placeholder="Get Started">
+
+        <select>
+            <option>Select Goal</option>
+            <option>Weight Loss</option>
+            <option>Build Muscle</option>
+            <option>Stay Fit</option>
+        </select>
+
+        <input type="text" placeholder="Schedule">
+
+        <textarea placeholder="Contact"></textarea>
+
+        <button type="submit">Start Today</button>
+    </form>
+    
+
+    </div>
+    
+    
+    
+
+    <div class="cart">
+        
+        <div class="cart1">
+            <div class="img"><img src="./image/cart3.png"><h1>Personal Training</h1>
+                <br>
+                <p>Get one-on-one guidance from professional trainers and follow workouts designed around your fitness goals</p></div>
+            
+        </div>
+        <div class="cart2">
+            <div class="img"><img src="./image/cart2.png" alt=""><h1>workout Plane</h1><br><p>Follow simple and effective workout routines that help you improve strength, fitness, and overall health.</p></div>
+        </div>
+        <div class="cart3">
+            <div class="img"><img src="./image/cart1.png" alt=""><h1>Live classes</h1><br><p>Join energetic fitness classes and train with a community that keeps you motivated and active.</p></div>
+        </div>
+    </div>
+    <section id="Customer">
+    <div class="customer">
+        <h1>What our </h1><h2>Members Say!</h2>
+        
+        <div class="customer1">
+            <i class="fa-solid fa-quote-left" style="color: #7CFF00; font-size: 30px; "></i>
+            <p>“FitZone completely changed the way I approach fitness. The trainers are supportive and the workouts are easy to follow.”</p>
+           <div class="memimg">
+            <img src="./image/member1.png" alt="">
+           </div><p id="tdesign">Name:Ahmed Khan</p> <p id="tdesign2">Role:FitZone Member</p>
+            
+        </div>
+
+        <div class="customer2">
+            <i class="fa-solid fa-quote-left" style="color: #7CFF00; font-size: 30px; "></i>
+            <P>“The workout plans are simple, effective, and motivating. I feel stronger and more confident every day.”</p>
+                <div class="memimg">
+            <img src="./image/member2.png" alt="">
+           </div><p id="tdesign">Name:Soniya</p> <p id="tdesign2">Role:FitZone Member</p>
+        </div>
+    </div>
+    </section>
+    <section id="Pricing">
+    
+        <div class="feature">Pricing</div>
+        
+
+    <div class="cart11">
+        
+        <div class="cart12">
+            
+        <h1><i class="fa-regular fa-star" style="color: #7CFF00; font-size: 30px; "></i>Basic Plan</h1>
+        <br>        
+        <h2><i class="fa-solid fa-check"></i> Access to gym</h2>
+        <br>
+        <h2><i class="fa-solid fa-check"></i> Basic workout Plan</h2>
+    <br>
+        <h2><i class="fa-solid fa-check"></i> Fitness guidance</h2>
+  <br>
+        <h2><i class="fa-solid fa-check"></i> Monthly progress check</h2>  
+        <button>Go Started</button>
+                    </div>
+        <div class="cart22">
+                        <h1><i class="fa-solid fa-gift" style="color: #7CFF00; font-size: 30px;"></i>Pro Plan</h1>
+            <br>
+            <h2><i class="fa-solid fa-check"></i> Unlimited gym access</h2>
+            <br>
+                <h2><i class="fa-solid fa-check"></i> Personalized workout </h2>
+                <br>
+                <h2><i class="fa-solid fa-check"></i> Personal trainer support</h2>
+                <br>
+                <h2><i class="fa-solid fa-check"></i> Nutrition guidance</h2>
+                <button>Choose Pro</button>           
+        </div>
+        <div class="cart33">
+            <h1><i class="fa-solid fa-heart-circle-plus"style="color: #7CFF00; font-size: 30px;"></i>Premimum Plane</h1>
+            <br>
+            <h2><i class="fa-solid fa-check"></i> Personal trainer</h2>
+            <br>
+                <h2><i class="fa-solid fa-check"></i> Custom fitness program</h2>
+                <br>
+                <h2><i class="fa-solid fa-check"></i> Nutrition plan</h2>
+                <br>
+                <h2><i class="fa-solid fa-check"></i> Weekly progress tracking</h2>
+            
+            <button>Choose Premimum</button>                
+
+
+
+        </div>
+        </section>
+    </div>
+    <div class="footer">
+        <div class="name"><h2><i class="fa-regular fa-alarm-clock" style="color: #7CFF00;"></i>FitZone</h2>
+            <br><br><br>
+            <p> Your fitness journey starts here. Train smarter, stay stronger, and become the best version of yourself.</p>
+            <br><br><br>
+       <center> <i class="fa-brands fa-whatsapp"style="color: #7CFF00;"margin-left="10px"></i><i class="fa-brands fa-instagram"style="color: #7CFF00;"></i><i class="fa-brands fa-facebook"style="color: #7CFF00;"></i></center></div>
+       
+       <div class="link">
+        <h2>Quick link</h2>
+        <p><a href="#Home">Home</a></p>
+        <p><a href="#feature">feature</a></p>
+        <p><a href="#Pricing">Pricing</a></p>
+         <p><a href="#Customer">Member</a></p>
+        <p><a href="#Home">Contact us</a></p>
+         </div>
+
+       
+       
+       
+              
+    </div>
+</body>
+</html>

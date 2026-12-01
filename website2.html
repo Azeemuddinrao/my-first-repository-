@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            height: 700px;
+            /* border: 2px solid; */
+            background: url(./image/file_000000007af48211aaaabfdbcb60cea1.png) no-repeat center center/cover ;
+            width: 100%;
+            
+        }
+
+        .container img{
+            width: 100%;
+            height: 100%;
+        }
+        .header{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            
+            height: 80px;
+            /* position: absolute; */
+            top: 3px;
+            background-color: black;
+            opacity: 0.8;
+            width: 100%;
+            position: fixed;
+        }
+        .logo{
+            width: 150px;
+             /* border: 2px solid white; */
+
+        }
+        .logo img{
+
+            width: 100%;
+        }
+               ul{
+            display: flex;
+            list-style: none;
+            
+            /* border: 2px solid white; */
+        
+        }
+        
+        ul li a{
+            text-decoration: none;
+            color: white;
+            padding: 13px;
+            font-size: 20px;
+            transition-duration: 0.3s;
+        }
+        ul li{
+            position: relative;
+        }
+        ul li a:hover {
+
+            color:  #E91E63;
+         text-decoration: underline;
+        text-underline-offset: 6px;
+}
+.mega-menu{
+    position:absolute;
+    top:45px;
+    left:40px;
+    width:600px;
+    background:#1b1b1b;
+    padding:25px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    border-top:3px solid #E91E63;
+    /* opacity:0; */
+    visibility:hidden;
+    transition:0.3s;
+    box-shadow:0 10px 25px rgba(0,0,0,.5);
+}
+.dropdown:hover .mega-menu{
+    opacity:1;
+    visibility:visible;
+}
+.mega-menu h3{
+    color:#E91E63;
+    margin-bottom:12px;
+    font-size:17px;
+}
+.mega-menu a{
+    display:block;
+    color:#ddd;
+    margin:10px 0;
+    font-size:14px;
+}
+.mega-menu a:hover{
+    color:#E91E63;
+}
+.icons{
+    color: white;
+    /* border: 2px solid white; */
+    display: flex;
+    justify-content: space-between;
+    width: 120px;
+    font-size: 20px;
+    cursor: pointer;
+    
+}
+#color1:hover .mega-search{
+    color: #E91E63;
+    transition: 0.5s;
+    opacity:1;
+    visibility:visible;
+}
+#color2:hover .login{
+    color: #E91E63;
+     transition: 0.5s;
+    opacity:1;
+    visibility:visible;
+}
+#color3:hover{
+    color: #E91E63;
+}
+input{
+    width:100%;
+    height:60px;
+    padding:0 25px;
+    border:2px solid #E91E63;
+    background:#1b1b1b;
+    border-radius:20px;
+    font-size:18px;
+}
+.mega-search{
+    position:absolute;
+    top:55px;
+    left:480px;
+    width:800px;
+    height: 300px;
+    background:#1b1b1b;
+    padding:25px;
+    gap:25px;
+    /* border-top:3px solid #E91E63; */
+    opacity:0.9;
+    visibility:hidden;
+    transition: 0.3s;
+    box-shadow:0 10px 25px rgba(0,0,0,.5);
+}
+#icons12{
+    display: flex;
+}
+#icons32{
+    padding-top: 20px;
+    padding-right: 20px;
+}
+.trending{
+    /* border: 2px solid #E91E63; */
+    height: 200px;
+    width: 310px;
+    float: left;
+}
+.trending h4{
+    margin-top: 13px;
+    color: white;
+    font-size: 20px;
+    text-align: left;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.tproduct{
+    width: 110px;
+    height: 35px;
+    border-radius: 10px;
+    border: 2px solid white;  
+    margin-top: 10px;
+    float: left;
+    
+}
+.tproduct p{
+      display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 13px;
+    padding-top: 10px;
+    color: white;
+}
+.trendingproduct{
+    margin-top: 10px;
+    float: left;
+    width:400px;
+    height: 200px;
+    border-left: 1px solid gray;
+    color: white;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.trendingproduct img{
+    width: 100%;
+    border-radius: 10px;
+    opacity: inherit;
+}
+.login{
+    position:absolute;
+    top:55px;
+    left:990px;
+    border-radius: 20px;
+    width:400px;
+    height: 600px;
+    background:#1b1b1b;
+    /* border-top:3px solid #E91E63; */
+    border: 2px solid gray;
+    
+    visibility:hidden;
+    transition: 0.3s;
+    box-shadow:0 10px 25px rgba(3, 3, 3, 0.5);
+}
+.userlogo{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: 2px solid #E91E63;
+    font-size: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 150px;
+    color: white;
+}
+.welcome h1{
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.welcome h2{
+    color: white;
+    font-size: 15px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.welcome input{
+    width:350px;
+    height: 30px;
+    border: 2px solid white;
+    border-radius: 7px;
+    margin-top: 20px;
+    color: white;
+}
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 12px 0;
+}
+.remember h4{
+    margin-left: 5px;
+    color: #E91E63;
+       color: #ddd;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.remember input {
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+    margin-left: 30px;
+    accent-color: #E91E63;
+}
+button{
+    width: 350px;
+    height: 40px;
+    color: white;
+    background-color: #E91E63;
+    border-radius: 5px;
+    font-size: 20px;
+}
+#btnacc{
+    width: 350px;
+    height: 40px;
+    color: white;
+    background-color: transparent;
+    border: 2px solid gray;
+    border-radius: 5px;
+    font-size: 20px;
+}
+#appses{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+.apps{
+    width: 80px;
+    height: 80px;
+    border-radius: 5px;
+    
+}
+.apps img{
+    width: 100%;
+    border-radius: 5px;
+}
+.intro{
+            position: absolute;
+            /* border: 2px solid; */
+            width: 400px;
+            height: 500px;
+            text-align: left;
+            top: 150px;
+            left: 100px;
+        }
+        .intro h1{
+         color:white;
+         font-size: 50px;
+        }
+        .intro h2{
+            color:#E91E63;
+            font-size: 60px;
+        }
+        .intro p{
+            text-align: left;
+            font-size: 25px;
+            color: white;
+        }
+        .intro button{
+            cursor: pointer;
+            width: 170px;
+            height: 40px;
+            background-color: #E91E63;
+            font-size: 20px;
+            border-radius: 10px;
+            border: #E91E63;
+            
+        }
+        .navquality{
+            background-color: #111111;
+            width: 100%;
+            height: 100px;
+            border-radius: 20px;
+            display: flex;
+            justify-content: space-around;
+            
+        }
+        .premium{
+            border-radius: 5px;
+            width: 140px;
+            height: 100px;
+            /* border: 2px solid white; */
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            color: #E91E63;
+            font-size: 40px;
+        }
+        .premium h3{
+            color: white;
+            font-size: 19px;
+            padding-right: 5px;
+        }
+        body{
+            background-color: black;
+        }
+        .shoptext{
+            width: 350px;
+            height: 130px;
+            margin-top: 20px;
+            margin-left: 20px;
+            
+        }
+        .shoptext h2{
+            color: #E91E63;
+            font-size: 40px;
+        }
+        .shoptext p{
+            color: white;
+            font-size: 15px;
+        }
+        .shopcart{
+            border-radius: 5px;
+            width: 100%;
+            height: 400px;
+            background-color: #111111;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .cart1{
+            width: 250px;
+            height: 300px;
+            border: 2px solid white;
+            border-radius: 10px;
+            background-color: black;
+            transition: 0.6s;
+        }
+        .cart1:hover{
+            transform: scale(1.2);
+        }
+        .cart1 img{
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+      
+        <div class="header">
+            <div class="logo">
+                <img src="./image/file_0000000050e48207b3d8237c6692b682.png" alt="">
+            </div>
+            <ul>
+                <li><a href="">Home</a></li>
+                     <li class="dropdown">
+                <a href="">Shop</a>
+                     <div class="mega-menu">
+
+                <div>
+                    <h3>Cricket T-Shirts</h3>
+                    <a href="#">Men Cricket Jerseys</a>
+                    <a href="#">Boys Cricket Jerseys</a>
+                    <a href="#">Pakistan Style Jerseys</a>
+                    <a href="#">Club Jerseys</a>
+                </div>
+
+                <div>
+                    <h3>Custom T-Shirts</h3>
+                    <a href="#">  Custom Name & Number</a>
+                    <a href="#">Custom Team Jersey</a>
+                    <a href="#">Custom Logo Jersey</a>
+                    <a href="#">Design Your Own</a>
+                </div>
+                <div>
+                    <h3>Team wear</h3>
+                    <a href="#"> Full Team Kits</a>
+                    <a href="#">Cricket Trousers</a>
+                    <a href="#">Team Caps</a>
+                    <a href="#">Team Accessorie</a>
+                </div>
+                <li><a href="">Customize</a></li>
+                <li><a href="">Team kits</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+        
+        <div class="icons">
+            <i class="fa-solid fa-magnifying-glass" id="color1">
+                <div class="mega-search">
+                    <div id="icons12">
+                      <i class="fa-solid fa-magnifying-glass" id="icons32"></i>
+                      <input type="text" placeholder="Search for Product ">
+                        </div>
+                        <div class="trending">
+                            <h4>Popular Searches</h4>
+                            <div class="tproduct"><p>Cricket Jersey</p></div>
+                            <div class="tproduct"><p>Custom T shirt</p></div>
+                            <div class="tproduct"><p>Team Jersey</p></div>
+
+                        </div>
+                        <div class="trendingproduct">
+                            Trending product
+                            <img src="./image/ChatGPT Image Sep 2, 2026, 11_28_41 PM.png" alt="">
+                        </div>
+                </div>
+
+        </i>
+        <i class="fa-regular fa-user" id="color2">
+           <div class="login">
+            <div class="userlogo">
+                <i class="fa-regular fa-user"></i>
+            </div>
+            <div class="welcome">
+                <h1>Welcome!</h1>
+                <h2>Login your account</h2>
+                <input type="text" placeholder="Email Addres ">
+                <input type="text" placeholder="Password ">
+            </div>
+                <div class="remember">
+                <input type="checkbox" id="remember">
+                <label for="remember"><h4>Forgot Password!</h4></label>
+               
+            </div>
+             <button>Login</button>
+            <br> or <br>
+             <button id="btnacc">Create New Account</button>
+             <div id="appses">
+                <div class="apps"><img src="./image/images.png" alt=""></div>
+                 <div class="apps"><img src="./image/images (1).png" alt=""></div>
+                  <div class="apps"><img src="./image/images2.jfif" alt=""></div>
+             </div>
+           </div> 
+        </i>
+        <i class="fa-solid fa-cart-shopping" id="color3"></i></div>
+    </div>
+    <div class="intro">
+        <h2>Custom T-shirt</h2>
+        <h1 >Design Your</h1>
+        <h1 >Own shirt</h1>
+        <br>
+        <p>Create your own performance shirt with your name logo number and design.</p>
+        <br>
+        <br>
+        <button>Shop Now<i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+    </div>
+    <div class="navquality">
+        <div class="premium"><i class="fa-regular fa-star"></i><h3>Premium Quality 100%</h3></div>
+         <div class="premium"><i class="fa-solid fa-pen-ruler"></i><h3>Custom Design</h3></div>
+         <div class="premium"><i class="fa-solid fa-truck-fast"></i><h3>Fast Delivery</h3></div>
+         <div class="premium"><i class="fa-solid fa-credit-card"></i><h3>Secure Payment</h3></div>
+         
+    </div>
+    <div class="shoptext">
+        <h2>Shop By Catogery</h2>
+        <br>
+        <p>Choose Form Our Exclasive Collection</p>
+    </div>
+    <div class="shopcart">
+      <div class="cart1">
+        <img src="./image/ChatGPT Image Sep 3, 2026, 05_44_15 PM.png" alt="">
+      </div>
+      <div class="cart1">
+        <img src="./image/ChatGPT Image Sep 3, 2026, 05_52_16 PM.png" alt="">
+      </div>
+      <div class="cart1">
+        <img src="./image/ChatGPT Image Sep 3, 2026, 05_56_10 PM.png" alt="">
+      </div>
+      <div class="cart1">
+        <img src="./image/ChatGPT Image Sep 3, 2026, 05_44_15 PM.png" alt="">
+      </div>
+    </div>
+</body>
+</html>

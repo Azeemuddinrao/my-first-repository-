@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>practice</title>
+    <style>
+        .container{
+            margin-top: 300px;
+            width: 100%;
+            height: 500px;
+            border: 2px solid black;
+               align-items: center;
+            display: flex;
+            justify-content: center;
+        }
+        .card{
+            border: 2px solid black;
+            width: 350px;
+            height: 450px;
+            border-radius: 20px;
+            
+            /* background-color: aqua; */
+        }
+        img{
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+        }
+        .info{
+            border: 2px solid black;
+            width: 350px;
+            height: 450px;
+            border-radius: 20px;
+            background-color: black;
+            opacity: 0.8;
+            position: absolute;
+            top: -100%;
+           
+            visibility: hidden;
+            transition: 0.7s;
+        }
+        .card:hover .info{
+            top: 320px;
+            visibility: visible;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <img src="./image/ChatGPT Image Aug 27, 2026, 11_33_01 AM.png" alt="">
+            <div class="info">
+
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>

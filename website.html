@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nike </title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            /* background-color: #1E1E1E; */
+        }
+        .Navbar{
+            display: flex;
+            height: 100px;
+            /* border: 2px solid black; */
+            background-color: black;
+            opacity: 0.7;
+             position: fixed;
+                top: 0;
+            width: 100%;
+             z-index: 1000;
+        }
+        .logo{
+            
+            /* border: 2px solid black; */
+            width: 100px;
+            height: 100px;
+            text-align: center;
+            color:white;
+            font-weight: bold;
+            margin-left: 30px;
+            font-size: 15px;
+        }
+        .logo img{
+            width: 100%;
+            height: 75%;
+            
+        }
+        ul{
+            list-style: none;
+            align-items: center;
+            display: flex;
+            margin-left: 100px;
+            font-size: 18px;
+            margin-top: 10px;
+
+        }
+        ul li{
+          padding: 10px;
+          
+        }
+        ul li a{
+            text-decoration: none;
+          color:white;
+        }
+        ul li a:hover{
+            /* background-color:gray; */
+            border-bottom: 2px solid green;
+        }
+        .container{
+           background: url(./image/523y54.png);
+            height: 600px;
+        }
+        .intro{
+            /* border: 2px solid black; */
+            height: 300px;
+            width: 500px;
+            position: absolute;
+            font-size: 70px;
+            text-align: center;
+            color: white;
+            font-family:;
+            top: 180px;
+        }
+        button{
+            width:100px;
+            height: 30px;
+            background-color: transparent;
+            border-radius: 20px;
+            border: 2px solid white;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+            
+        }
+        button:hover{
+            background-color: black;
+            border-bottom: 2px solid green;
+        }
+        .cart{
+            height: 600px;
+            border: 2px solid black;
+            margin-top: 10px;
+            display: flex;
+            justify-content: space-around;
+            /* background-color: #242424; */
+            background-color: #1E1E1E;
+        }
+        .cart1{
+            margin-top: 100px;
+            Width: 330px;
+            Height: 390px;
+            border: 2px solid black;
+            border-radius: 20px;
+            background-color: #ffffff;
+        }
+         .cart2{
+            border-radius: 20px;
+            margin-top: 100px;
+            Width: 330px;
+            Height: 390px;
+            border: 2px solid black;
+            background-color: #ffffff;
+        }
+         .cart3{
+            border-radius: 20px;
+            margin-top: 100px;
+            Width: 330px;
+            Height: 390px;
+            border: 2px solid black;
+            background-color: #ffffff;
+        }
+        .img{
+            /* border: 2px solid; */
+              Width: 310px;
+            Height: 180px;
+            border-radius: 20px;
+            margin-top: 5px;
+            margin-left: 8px;
+            
+
+        }
+        .img img{
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+        }
+        .heading1{
+            text-align: center;
+            font-size: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="Navbar">
+        <div class="logo"><img src="./image/—Pngtree—coffee logo design icon a_21132236.png" alt="">Coffe Cafe</div>
+        <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">Services</a></li>
+            <li><a href="">About</a></li>
+            <li><a href="">Contact us</a></li>
+        </ul>
+    </div>
+    
+    <div class="intro">
+        Welcome to my coffe Cafe
+        <br>
+        <button>Order Now</button>
+    </div>
+    </div>
+    <br>t
+    <h1 class="heading1">Our services </h1>
+    <div class="cart">
+        
+        <div class="cart1">
+            <div class="img"><img src="./image/cappuccino(1).jpg" alt=""></div>
+            
+        </div>
+        <div class="cart2">
+            <div class="img"><img src="./image/espresso(1).jpg" alt=""></div>
+        </div>
+        <div class="cart3">
+            <div class="img"><img src="./image/latte(1).jpg" alt=""></div>
+        </div>
+    </div>
+</body>
+</html>
